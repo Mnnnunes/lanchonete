@@ -33,11 +33,11 @@ const STORE = {
 };
 
 const ASSETS = {
-  logo: "/manus-storage/brasa-logo_8807f892.png",
-  hero: "/manus-storage/brasa-hero-burger_b15078ee.jpg",
-  featured: "/manus-storage/brasa-featured-burger_1a32401f.jpg",
-  kitchen: "/manus-storage/brasa-kitchen-prep_71f6e3af.jpg",
-  spread: "/manus-storage/brasa-gallery-spread_38e7eed2.jpg",
+  logo: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/zQtLzCYfDlUDalwX.png",
+  hero: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/FkVnQZKpgQvsrzFS.jpg",
+  featured: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/UWtkwwjsGwezlZbI.jpg",
+  kitchen: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/rtEpDiZKgXvACoJl.jpg",
+  spread: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/skFwfSwuTiQiNtpq.jpg",
 };
 
 const categories = ["Todos", "Hambúrgueres", "Combos", "Porções", "Bebidas", "Sobremesas"];
